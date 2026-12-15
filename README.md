@@ -6,9 +6,9 @@ Free offline Android music player for personal, noncommercial use. This reposito
 
 ## Download Personal Edition APK
 
-[Download SoundsGood Personal Edition 4.3 (build 7) APK](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build7/SoundsGood-Personal-4.3.apk) (`16,859,970` bytes, Android 7.0 / API 24 or newer). [SHA-256 checksum](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build7/SHA256SUMS.txt) · [Release notes](https://github.com/sulaimonao/SoundsGood/releases/tag/personal-v4.3-build7).
+[Download SoundsGood Personal Edition 4.3 (build 8) APK](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build8/SoundsGood-Personal-4.3.apk) (`16,859,970` bytes, Android 7.0 / API 24 or newer). [SHA-256 checksum](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build8/SHA256SUMS.txt) · [Release notes](https://github.com/sulaimonao/SoundsGood/releases/tag/personal-v4.3-build8).
 
-- **APK SHA-256:** `de945075a44d6623ab7f2906788a7488fde416387ea23c3a41a3b59d5e1b3d00`
+- **APK SHA-256:** `7d80a050b847775e0dcfc2ccee4e7314d79066e38a30193a388b028cb64448d2`
 - **Signing Certificate SHA-256:** `5C:13:04:85:97:4F:68:C3:13:C6:36:7A:E7:85:62:48:89:D6:71:D7:84:E0:54:5C:F1:2B:C4:7F:3F:E0:DD:B9` (`CN=Akeem Oluwadamilare Sulaimon, OU=Personal Edition, O=SoundsGood, C=US`)
 
 Verify the downloaded APK against `SHA256SUMS.txt` before installing:
@@ -17,7 +17,7 @@ Verify the downloaded APK against `SHA256SUMS.txt` before installing:
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-Install the verified APK directly on Android 7.0+ or over ADB (`adb -s SERIAL install SoundsGood-Personal-4.3.apk`). Do not use `-r` to overwrite a locally built debug or differently signed `com.aistudio.soundsgood.kxmprz` installation; install on a clean device/emulator or back up and remove any prior local debug build first. Distributed under the [Personal Use Only License](LICENSE) with [third-party notices](THIRD_PARTY_NOTICES.md).
+Install the verified APK directly on Android 7.0+ or over ADB (`adb -s SERIAL install SoundsGood-Personal-4.3.apk`, or `adb -s SERIAL install -r SoundsGood-Personal-4.3.apk` when upgrading from `personal-v4.3-build7`). Do not use `-r` to overwrite a locally built debug or differently signed `com.aistudio.soundsgood.kxmprz` installation; install on a clean device/emulator or back up and remove any prior local debug build first. Distributed under the [Personal Use Only License](LICENSE) with [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Build and run Personal Edition
 

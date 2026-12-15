@@ -8,7 +8,7 @@ from build_legal_assets import expected_asset
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
-EXPECTED = {'index.html', 'full-privacy.html', 'full-terms.html', 'personal-privacy.html',
+EXPECTED = {'index.html', 'full-privacy.html', 'full-terms.html', 'ios-privacy.html', 'personal-privacy.html',
             'personal-license.html', 'support.html', 'mac-companion.html', 'third-party.html'}
 VOID = {'meta', 'link', 'br', 'hr', 'img', 'input', 'source', 'wbr'}
 APPROVED_IMAGES = {
@@ -69,5 +69,5 @@ assert (ROOT / 'app/src/main/assets/legal/personal-disclosures.txt').read_text()
 assert 'END OF TERMS AND CONDITIONS' in (DOCS / 'licenses/Apache-2.0.txt').read_text()
 ofl = (DOCS / 'licenses/OFL-1.1.txt').read_text()
 assert all(s in ofl for s in ('5) The Font Software', 'TERMINATION', 'DISCLAIMER'))
-print('PASS: 8 static pages; local links, HTML structure, no active content/remote assets,')
+print('PASS: 9 static pages; local links, HTML structure, no active content/remote assets,')
 print('public-file safeguards, complete base license texts, and exact offline disclosure consistency.')
