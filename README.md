@@ -2,7 +2,22 @@
 
 # SoundsGood Personal Edition
 
-Build your own free Android music player for personal, noncommercial use. This repository contains **Personal Edition** (`com.aistudio.soundsgood.kxmprz`), not the commercial **SoundsGood Full** app on Google Play. **SoundsGood Sync** is the separate free Mac companion linked below. No Personal APK is distributed here.
+Free offline Android music player for personal, noncommercial use. This repository contains **Personal Edition** (`com.aistudio.soundsgood.kxmprz`), distributed both as a verified signed Android APK below and as buildable source. **SoundsGood Full** is the separate commercial app available on Google Play, and **SoundsGood Sync** is the separate free Mac companion linked below.
+
+## Download Personal Edition APK
+
+[Download SoundsGood Personal Edition 4.3 (build 7) APK](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build7/SoundsGood-Personal-4.3.apk) (`16,859,970` bytes, Android 7.0 / API 24 or newer). [SHA-256 checksum](https://github.com/sulaimonao/SoundsGood/releases/download/personal-v4.3-build7/SHA256SUMS.txt) · [Release notes](https://github.com/sulaimonao/SoundsGood/releases/tag/personal-v4.3-build7).
+
+- **APK SHA-256:** `de945075a44d6623ab7f2906788a7488fde416387ea23c3a41a3b59d5e1b3d00`
+- **Signing Certificate SHA-256:** `5C:13:04:85:97:4F:68:C3:13:C6:36:7A:E7:85:62:48:89:D6:71:D7:84:E0:54:5C:F1:2B:C4:7F:3F:E0:DD:B9` (`CN=Akeem Oluwadamilare Sulaimon, OU=Personal Edition, O=SoundsGood, C=US`)
+
+Verify the downloaded APK against `SHA256SUMS.txt` before installing:
+
+```sh
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+Install the verified APK directly on Android 7.0+ or over ADB (`adb -s SERIAL install SoundsGood-Personal-4.3.apk`). Do not use `-r` to overwrite a locally built debug or differently signed `com.aistudio.soundsgood.kxmprz` installation; install on a clean device/emulator or back up and remove any prior local debug build first. Distributed under the [Personal Use Only License](LICENSE) with [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Build and run Personal Edition
 
@@ -34,25 +49,19 @@ Open **SoundsGood** from the launcher, grant the requested music access, and pla
 
 The [Personal Use Only License](LICENSE) permits free local builds, use and private modifications for your own noncommercial purposes. It preserves GitHub platform rights; other redistribution or commercial use requires separate permission, subject to the exceptions in the license. Keep the [third-party notices](THIRD_PARTY_NOTICES.md) with your copy. The Gradle wrapper is distributed under [Apache License 2.0](docs/licenses/Apache-2.0.txt).
 
-## 🎵 Get early access to SoundsGood Full
+## 🎵 SoundsGood Full on Google Play
 
 **Your music. Your library. Your way.**
 
-Discover a more personal music experience with smart playlists, listening statistics, mood tagging, music journals and offline playback.
+Discover a more personal music experience with smart playlists, listening statistics, mood tagging, music journals, backup & restore, and offline playback.
 
 **$4.99 — one-time purchase. No ads. No subscriptions.**
 
 <img src="docs/images/01-library.png" width="175" alt="SoundsGood Full music library"> <img src="docs/images/05-player.png" width="175" alt="Now playing with mood and journal controls"> <img src="docs/images/06-journal.png" width="175" alt="A listening note in the music journal">
 
-## Join the Google Play closed test
+[Get SoundsGood Full on Google Play](https://play.google.com/store/apps/details?id=com.sulaimonao.soundsgood.full)
 
-1. [Join our Discord community](https://discord.gg/7jYxyyqHm) and privately message the server owner with your Google Play email address to request beta access. Please don’t post your email in a public channel or GitHub issue.
-2. Once added, join the closed test on the web. Then open Google Play on Android using that same account to install SoundsGood Full.
-3. Stay enrolled for at least **14 consecutive days**, enjoy the app and share your feedback.
-
-[![Web — Join closed testing](branding/play-web.svg)](https://play.google.com/apps/testing/com.sulaimonao.soundsgood.full) [![Android — Open in Google Play](branding/play-android.svg)](https://play.google.com/store/apps/details?id=com.sulaimonao.soundsgood.full)
-
-Your support helps shape the future of SoundsGood.
+[![Android — Open in Google Play](branding/play-android.svg)](https://play.google.com/store/apps/details?id=com.sulaimonao.soundsgood.full)
 
 ## SoundsGood Sync for Mac
 
