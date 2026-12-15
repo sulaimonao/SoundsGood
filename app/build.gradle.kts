@@ -13,7 +13,7 @@ android {
     applicationId = "com.aistudio.soundsgood.kxmprz"
     minSdk = 24
     targetSdk = 36
-    versionCode = 7
+    versionCode = 8
     versionName = "4.3"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
